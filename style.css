@@ -1,0 +1,194 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #111, #c40000);
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+
+.login-container {
+    background: #000;
+    padding: 40px;
+    width: 350px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(255,0,0,0.6);
+}
+
+.logo img {
+    max-width: 120px;
+    margin-bottom: 20px;
+}
+
+.animated-text {
+    font-size: 22px;
+    margin-bottom: 25px;
+    animation: fadeSlide 2s ease-in-out infinite alternate;
+}
+
+@keyframes fadeSlide {
+    from {
+        opacity: 0.4;
+        transform: translateY(-5px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(5px);
+    }
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 6px;
+    border: none;
+    font-size: 15px;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background: red;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: darkred;
+}
+
+#error-message {
+    color: #ff4c4c;
+    margin-top: 10px;
+}
+
+
+.about-container {
+    background: #000;
+    padding: 40px;
+    width: 80%;
+    max-width: 600px;
+    margin: 60px auto;
+    text-align: center;
+    border-radius: 12px;
+    color: white;
+    box-shadow: 0 0 20px rgba(255,0,0,0.6);
+}
+
+.about-container h1 {
+    margin-bottom: 20px;
+}
+
+.about-text {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.claims-btn {
+    display: inline-block;
+    padding: 14px 30px;
+    background: red;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    border-radius: 8px;
+}
+
+.claims-btn:hover {
+    background: darkred;
+}
+
+
+.bank-container {
+    max-width: 900px;
+    margin: 40px auto;
+    color: white;
+    text-align: center;
+}
+
+.claims-section {
+    background: #000;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255,0,0,0.6);
+    margin-bottom: 30px;
+}
+
+.claims-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.claim-box {
+    background: #111;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.status.approved {
+    color: #00ff88;
+    font-weight: bold;
+}
+
+.amount {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+.total-balance {
+    margin-top: 25px;
+    padding-top: 15px;
+    border-top: 1px solid #444;
+}
+
+.actions-section {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 40px;
+}
+
+.action-btn {
+    background: red;
+    padding: 15px 25px;
+    border-radius: 10px;
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.action-btn:hover {
+    background: darkred;
+}
+
+.lawyer-card {
+    display: flex;
+    background: #000;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(255,0,0,0.6);
+    gap: 20px;
+}
+
+.lawyer-photo img {
+    width: 120px;
+    height: 120px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+.lawyer-info {
+    text-align: left;
+}
